@@ -1,0 +1,16 @@
+{
+  "total_extracted": 184,
+  "by_company": {
+    "BHHC": 84,
+    "State Farm": 100
+  },
+  "targets": {
+    "BHHC": 84,
+    "State Farm": 113,
+    "Marsh": 1721,
+    "Humana": 2211,
+    "TOTAL": 4129
+  },
+  "completion_rate": "4.5%",
+  "status": "Partial - see FINAL_SUMMARY.md for details"
+}

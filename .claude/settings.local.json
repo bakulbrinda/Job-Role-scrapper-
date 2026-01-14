@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(python test_workflow.py:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python:*)",
+      "Bash(playwright install:*)",
+      "WebFetch(domain:careers.humana.com)",
+      "Bash(find:*)",
+      "Bash(rm:*)"
+    ]
+  }
+}

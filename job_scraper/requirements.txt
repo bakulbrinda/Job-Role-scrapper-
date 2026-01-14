@@ -1,0 +1,22 @@
+# Core scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Advanced HTTP
+cloudscraper>=1.2.71
+curl-cffi>=0.6.0
+tls-client>=0.2.0
+fake-useragent>=1.4.0
+
+# Browser automation
+selenium>=4.15.0
+undetected-chromedriver>=3.5.4
+playwright>=1.40.0
+playwright-stealth>=1.0.0
+seleniumbase>=4.20.0
+
+# Utilities
+tqdm>=4.66.0
+pandas>=2.1.0
+openpyxl>=3.1.0
